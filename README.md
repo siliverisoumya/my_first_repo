@@ -1,1 +1,2 @@
-Learning Git and GitHub
+# My First Git Repository
+I am learning Git and GitHub.
